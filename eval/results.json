@@ -1,0 +1,172 @@
+{
+  "summary": {
+    "total": 27,
+    "passed": 27,
+    "failed": 0,
+    "ran_at": "2026-12-01T15:50:31.037Z"
+  },
+  "results": [
+    {
+      "case": "get_returns_live",
+      "check": "no error",
+      "pass": true,
+      "detail": "7886ms, source=tencent_qfq"
+    },
+    {
+      "case": "get_returns_live",
+      "check": "n_returns in [1550,1650]",
+      "pass": true,
+      "detail": "got 1613"
+    },
+    {
+      "case": "get_returns_live",
+      "check": "sd_pct in [3.8,4.4]",
+      "pass": true,
+      "detail": "got 4.1095"
+    },
+    {
+      "case": "get_returns_live",
+      "check": "series_id contract",
+      "pass": true,
+      "detail": "got TSLA_2019-08-01_2025-12-31"
+    },
+    {
+      "case": "detect_break",
+      "check": "no error",
+      "pass": true,
+      "detail": "50168ms"
+    },
+    {
+      "case": "detect_break",
+      "check": "break_date == 2021-03-18",
+      "pass": true,
+      "detail": "got 2021-03-18"
+    },
+    {
+      "case": "detect_break",
+      "check": "BF F ~= 15.34",
+      "pass": true,
+      "detail": "got 15.343"
+    },
+    {
+      "case": "detect_break",
+      "check": "placebo p <= 0.01",
+      "pass": true,
+      "detail": "got 0.002"
+    },
+    {
+      "case": "detect_break",
+      "check": "stage1 ann.vol ~= 78.9",
+      "pass": true,
+      "detail": "got 78.91"
+    },
+    {
+      "case": "detect_break",
+      "check": "stage2 ann.vol ~= 59.7",
+      "pass": true,
+      "detail": "got 59.73"
+    },
+    {
+      "case": "fit_volatility",
+      "check": "no error",
+      "pass": true,
+      "detail": "43851ms"
+    },
+    {
+      "case": "fit_volatility",
+      "check": "stage2 beta1 in [0.93,0.97]",
+      "pass": true,
+      "detail": "got 0.9530"
+    },
+    {
+      "case": "fit_volatility",
+      "check": "stage2 nu in [4.5,6.5]",
+      "pass": true,
+      "detail": "got 5.30"
+    },
+    {
+      "case": "fit_volatility",
+      "check": "gamma insignificant both stages (|t|<2)",
+      "pass": true,
+      "detail": "t1=0.24, t2=1.37"
+    },
+    {
+      "case": "var_es_backtest",
+      "check": "no error",
+      "pass": true,
+      "detail": "47371ms"
+    },
+    {
+      "case": "var_es_backtest",
+      "check": "oos_days == 703",
+      "pass": true,
+      "detail": "got 703"
+    },
+    {
+      "case": "var_es_backtest",
+      "check": "xi diff insignificant (p>0.05)",
+      "pass": true,
+      "detail": "got 0.550"
+    },
+    {
+      "case": "var_es_backtest",
+      "check": "EVT 99% hits == 7",
+      "pass": true,
+      "detail": "got 7"
+    },
+    {
+      "case": "var_es_backtest",
+      "check": "EVT 99% Kupiec p > 0.9",
+      "pass": true,
+      "detail": "got 0.9909"
+    },
+    {
+      "case": "var_es_backtest",
+      "check": "normal 95% hits == 23",
+      "pass": true,
+      "detail": "got 23"
+    },
+    {
+      "case": "var_es_backtest",
+      "check": "normal 99% hits == 13",
+      "pass": true,
+      "detail": "got 13"
+    },
+    {
+      "case": "var_es_backtest",
+      "check": "EVT 95% passes Kupiec",
+      "pass": true,
+      "detail": "p=0.4640"
+    },
+    {
+      "case": "error_contract",
+      "check": "isError set",
+      "pass": true,
+      "detail": "isError=true"
+    },
+    {
+      "case": "error_contract",
+      "check": "code SERIES_NOT_FOUND",
+      "pass": true,
+      "detail": "got SERIES_NOT_FOUND"
+    },
+    {
+      "case": "error_contract",
+      "check": "message points to get_returns",
+      "pass": true,
+      "detail": "actionable recovery hint"
+    },
+    {
+      "case": "schema_contract",
+      "check": "bad date rejected",
+      "pass": true,
+      "detail": "isError=true"
+    },
+    {
+      "case": "schema_contract",
+      "check": "rejected fast (<5s, no R spawn)",
+      "pass": true,
+      "detail": "2ms"
+    }
+  ]
+}
